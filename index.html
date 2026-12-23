@@ -1,0 +1,200 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ералы Ерланулы — портфолио веб-разработчика</title>
+  <meta name="description" content="Портфолио студента Ералы Ерланулы: навыки веб-разработки, учебные проекты и контакты.">
+  <meta name="theme-color" content="#0F2F2A">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="hero" id="top">
+    <div class="hero__bar">
+      <a class="logo" href="#top" aria-label="Ералы Ерланулы — наверх">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span>Ералы Ерланулы</span>
+      </a>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="menu" aria-label="Основная навигация">
+        <a href="#about">Обо мне</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+
+    <div class="hero__content">
+      <div class="hero__text">
+        <p class="eyebrow">Портфолио студента · группа ТИБ-24Р</p>
+        <h1>Ералы Ерланулы</h1>
+        <p class="hero__lead">Учусь на третьем курсе Алматинского инновационного технического колледжа. Верстаю адаптивные страницы, пишу интерактивные элементы на JavaScript и изучаю информационную безопасность.</p>
+        <div class="hero__actions">
+          <a class="btn btn--accent" href="#projects">Смотреть проекты</a>
+          <a class="btn btn--ghost" href="#contacts">Написать мне</a>
+        </div>
+        <ul class="hero__stats" aria-label="Коротко обо мне">
+          <li><strong>3 курс</strong><span>ТИБ-24Р</span></li>
+          <li><strong>6+</strong><span>учебных работ</span></li>
+          <li><strong>Алматы</strong><span>Казахстан</span></li>
+        </ul>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <img src="images/workspace.svg" alt="" width="520" height="400">
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" id="about">
+      <div class="section__head">
+        <p class="eyebrow">Обо мне</p>
+        <h2>От учебной вёрстки к настоящим проектам</h2>
+      </div>
+      <div class="about">
+        <div class="about__text">
+          <p>Меня зовут Ералы, я студент группы ТИБ-24Р. Веб-разработка для меня — это умение превратить идею в удобный интерфейс: подобрать сетку, настроить отступы, добавить понятные подсказки и проверить всё на телефоне.</p>
+          <p>Вместе с вёрсткой я изучаю основы информационной безопасности: работаю с формами, проверяю ввод и слежу, чтобы данные личности и пароли не попадали в открытые хранилища.</p>
+          <ul class="facts">
+            <li><span class="facts__label">Учёба</span><span>Алматинский инновационный технический колледж, 3 курс</span></li>
+            <li><span class="facts__label">Группа</span><span>ТИБ-24Р</span></li>
+            <li><span class="facts__label">Направление</span><span>Веб-разработка и защита информации</span></li>
+            <li><span class="facts__label">Город</span><span>Алматы, Казахстан</span></li>
+          </ul>
+        </div>
+        <figure class="about__figure">
+          <img src="images/avatar.svg" alt="Иллюстрация: студент за ноутбуком с кодом на экране" width="420" height="360">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="skills">
+      <div class="section__head">
+        <p class="eyebrow">Навыки</p>
+        <h2>С чем я работаю</h2>
+        <p class="section__lead">Всё, что перечислено ниже, я применял в учебных работах и закреплял практикой.</p>
+      </div>
+      <div class="skills">
+        <article class="skill-card">
+          <h3>Вёрстка</h3>
+          <ul class="chips">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Flexbox</li>
+            <li>Grid</li>
+            <li>Адаптивность</li>
+            <li>Формы и доступность</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>JavaScript</h3>
+          <ul class="chips">
+            <li>DOM</li>
+            <li>События</li>
+            <li>localStorage</li>
+            <li>Регулярные выражения</li>
+            <li>Таймеры</li>
+            <li>fetch</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Инструменты</h3>
+          <ul class="chips">
+            <li>VS Code</li>
+            <li>DevTools</li>
+            <li>Figma</li>
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>W3C-валидаторы</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section__head">
+        <p class="eyebrow">Проекты</p>
+        <h2>Учебные работы, которые можно открыть</h2>
+        <p class="section__lead">Три небольших проекта, собранных на практических занятиях. Каждый открывается прямо на этом сайте.</p>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <div class="project__thumb">
+            <img src="images/project-coffee.svg" alt="Превью проекта: лендинг кофейни «Дем»" width="400" height="240">
+          </div>
+          <div class="project__body">
+            <p class="project__tag">Вёрстка · адаптив</p>
+            <h3>Лендинг кофейни «Дем»</h3>
+            <p>Одностраничный сайт кофейни: первый экран, меню напитков, часы работы и контакты. Сетка перестраивается под телефон.</p>
+            <ul class="chips chips--small">
+              <li>HTML5</li>
+              <li>CSS Grid</li>
+              <li>Flexbox</li>
+            </ul>
+            <a class="project__link" href="projects/coffee/index.html">Открыть проект <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project__thumb">
+            <img src="images/project-calculator.svg" alt="Превью проекта: калькулятор на JavaScript" width="400" height="240">
+          </div>
+          <div class="project__body">
+            <p class="project__tag">JavaScript · события</p>
+            <h3>Калькулятор</h3>
+            <p>Калькулятор с поддержкой клавиатуры, очисткой и понятными подписями кнопок. Умеет делить, умножать и работать с дробями.</p>
+            <ul class="chips chips--small">
+              <li>JavaScript</li>
+              <li>DOM</li>
+              <li>Доступность</li>
+            </ul>
+            <a class="project__link" href="projects/calculator/index.html">Открыть проект <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project__thumb">
+            <img src="images/project-todo.svg" alt="Превью проекта: список дел с сохранением в браузере" width="400" height="240">
+          </div>
+          <div class="project__body">
+            <p class="project__tag">JavaScript · localStorage</p>
+            <h3>Список дел</h3>
+            <p>Задачи добавляются, отмечаются выполненными и удаляются. Список хранится в localStorage и остаётся после перезагрузки страницы.</p>
+            <ul class="chips chips--small">
+              <li>localStorage</li>
+              <li>События</li>
+              <li>Списки</li>
+            </ul>
+            <a class="project__link" href="projects/todo/index.html">Открыть проект <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__inner">
+      <div>
+        <p class="eyebrow">Контакты</p>
+        <h2>Давайте знакомиться</h2>
+        <p class="site-footer__text">Открыт к стажировкам и учебным проектам по веб-разработке.</p>
+      </div>
+      <ul class="contacts">
+        <li><span class="contacts__label">Email</span><a href="mailto:erlanulyerali08-wq@users.noreply.github.com">erlanulyerali08-wq@users.noreply.github.com</a></li>
+        <li><span class="contacts__label">GitHub</span><a href="https://github.com/erlanulyerali08-wq" target="_blank" rel="noopener">github.com/erlanulyerali08-wq</a></li>
+        <li><span class="contacts__label">Сайт</span><a href="https://erlanulyerali08-wq.github.io/portfolio/">erlanulyerali08-wq.github.io/portfolio</a></li>
+        <li><span class="contacts__label">Город</span><span>Алматы, Казахстан</span></li>
+      </ul>
+    </div>
+    <p class="site-footer__copy">© 2026 Ералы Ерланулы. Учебный сайт-портфолио.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
