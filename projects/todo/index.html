@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Список дел — учебный проект Ералы Ерланулы</title>
+  <meta name="description" content="Учебный проект: список дел на JavaScript с сохранением в localStorage.">
+  <style>
+    :root { --ink:#0F2F2A; --paper:#F4F8F6; --card:#FFFFFF; --teal:#2BB8A3; --accent:#FFC857; --muted:#4A615C; --line:#D5E1DD; --danger:#B3261E; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100vh; font-family:"Segoe UI", Roboto, Arial, sans-serif; font-size:16px; line-height:1.55; color:var(--ink); background:radial-gradient(700px 320px at 88% 8%, rgba(43,184,163,0.20), transparent 65%), var(--paper); padding:28px 18px 48px; }
+    a { color:#0B6355; }
+    :focus-visible { outline:3px solid #0B6355; outline-offset:2px; border-radius:8px; }
+    .top { max-width:620px; margin:0 auto 20px; display:flex; justify-content:space-between; align-items:center; gap:12px; font-size:14.5px; }
+    .top a { font-weight:600; text-decoration:none; }
+    .top a:hover { text-decoration:underline; }
+    .top span { color:var(--muted); }
+    main { max-width:620px; margin:0 auto; }
+    .head { margin-bottom:20px; }
+    .kicker { margin:0 0 6px; font-size:12.5px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#0B6355; }
+    h1 { margin:0 0 8px; font-size:clamp(30px,5vw,42px); line-height:1.1; letter-spacing:-0.02em; }
+    .head p { margin:0; color:var(--muted); }
+    .app { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:22px; box-shadow:0 16px 40px rgba(15,47,42,0.10); }
+    .add { display:flex; gap:10px; margin-bottom:16px; }
+    .add input { flex:1; min-width:0; min-height:50px; padding:12px 16px; font:inherit; font-size:16px; color:var(--ink); background:#F8FBFA; border:1.5px solid var(--line); border-radius:12px; }
+    .add input::placeholder { color:#718883; }
+    .add input:focus { border-color:#0B6355; outline:2px solid rgba(11,99,85,0.25); outline-offset:1px; }
+    .add button { min-height:50px; padding:12px 22px; border:0; border-radius:12px; background:var(--ink); color:#fff; font:inherit; font-weight:700; font-size:16px; cursor:pointer; transition:background 0.15s ease; }
+    .add button:hover { background:#1B4A42; }
+    .filters { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+    .filters button { min-height:40px; padding:8px 16px; border:1px solid var(--line); border-radius:999px; background:#F4F8F6; color:#25423C; font:inherit; font-size:14px; font-weight:600; cursor:pointer; }
+    .filters button:hover { border-color:#9BBDB5; }
+    .filters button.is-active { background:var(--ink); border-color:var(--ink); color:#fff; }
+    .list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px; }
+    .item { display:flex; align-items:center; gap:12px; padding:10px 12px; border:1px solid var(--line); border-radius:14px; background:#FBFDFC; }
+    .item label { display:flex; align-items:center; gap:12px; flex:1; min-width:0; cursor:pointer; }
+    .item input[type="checkbox"] { width:22px; height:22px; flex:0 0 auto; accent-color:#0B6355; cursor:pointer; }
+    .item .text { word-break:break-word; }
+    .item.is-done .text { text-decoration:line-through; color:#6C827D; }
+    .item .del { flex:0 0 auto; width:40px; height:40px; border:0; border-radius:10px; background:transparent; color:#8A9B97; font-size:22px; line-height:1; cursor:pointer; }
+    .item .del:hover { background:#FDECEA; color:var(--danger); }
+    .empty { margin:16px 0 4px; padding:26px 16px; text-align:center; color:var(--muted); border:1.5px dashed var(--line); border-radius:14px; }
+    .empty[hidden] { display:none; }
+    .footer-row { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-top:16px; padding-top:14px; border-top:1px solid var(--line); font-size:14px; color:var(--muted); }
+    .clear-btn { min-height:40px; padding:8px 14px; border:1px solid var(--line); border-radius:10px; background:transparent; color:#25423C; font:inherit; font-size:14px; font-weight:600; cursor:pointer; }
+    .clear-btn:hover { border-color:#B3261E; color:var(--danger); }
+    .note { margin:16px 0 0; font-size:13.5px; color:var(--muted); }
+    footer { max-width:620px; margin:26px auto 0; font-size:13.5px; color:var(--muted); text-align:center; }
+    @media (max-width:480px) { .app { padding:16px; } .add { flex-direction:column; } .add button { width:100%; } }
+    @media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <a href="../../index.html">← Портфолио</a>
+    <span>Учебный проект</span>
+  </div>
+
+  <main>
+    <div class="head">
+      <p class="kicker">JavaScript · localStorage</p>
+      <h1>Список дел</h1>
+      <p>Задачи сохраняются в браузере и остаются на месте после перезагрузки страницы.</p>
+    </div>
+
+    <section class="app" aria-labelledby="form-title">
+      <h2 id="form-title" style="position:absolute;left:-9999px;">Добавить задачу</h2>
+      <form class="add" id="addForm" autocomplete="off">
+        <label for="taskInput" style="position:absolute;left:-9999px;">Новая задача</label>
+        <input id="taskInput" name="task" type="text" maxlength="120" placeholder="Например: сверстать блок проектов" aria-describedby="hint">
+        <button type="submit">Добавить</button>
+      </form>
+      <p id="hint" class="note" style="margin:-6px 0 14px;">Введите задачу и нажмите Enter или «Добавить».</p>
+
+      <div class="filters" role="group" aria-label="Фильтр задач">
+        <button type="button" class="is-active" data-filter="all" aria-pressed="true">Все</button>
+        <button type="button" data-filter="active" aria-pressed="false">Активные</button>
+        <button type="button" data-filter="done" aria-pressed="false">Готовые</button>
+      </div>
+
+      <ul class="list" id="list" aria-live="polite"></ul>
+      <p class="empty" id="empty">Пока пусто. Добавьте первую задачу — она появится здесь.</p>
+
+      <div class="footer-row">
+        <span id="counter">Всего задач: 0</span>
+        <button type="button" class="clear-btn" id="clearDone">Удалить готовые</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Ералы Ерланулы · практика 15</footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var STORAGE_KEY = 'erlanuly-todo-v1';
+      var form = document.getElementById('addForm');
+      var input = document.getElementById('taskInput');
+      var list = document.getElementById('list');
+      var empty = document.getElementById('empty');
+      var counter = document.getElementById('counter');
+      var clearDone = document.getElementById('clearDone');
+      var filterButtons = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
+
+      var filter = 'all';
+      var tasks = load();
+
+      function load() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          var data = raw ? JSON.parse(raw) : [];
+          if (!Array.isArray(data)) return [];
+          return data.filter(function (t) { return t && typeof t.text === 'string'; }).map(function (t) {
+            return { id: String(t.id || Date.now() + Math.random()), text: t.text.slice(0, 120), done: Boolean(t.done) };
+          });
+        } catch (error) {
+          return [];
+        }
+      }
+
+      function save() {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(tasks)); } catch (error) { /* хранилище недоступно */ }
+      }
+
+      function visible() {
+        if (filter === 'active') return tasks.filter(function (t) { return !t.done; });
+        if (filter === 'done') return tasks.filter(function (t) { return t.done; });
+        return tasks;
+      }
+
+      function render() {
+        list.innerHTML = '';
+        var items = visible();
+        items.forEach(function (task) {
+          var li = document.createElement('li');
+          li.className = 'item' + (task.done ? ' is-done' : '');
+          li.dataset.id = task.id;
+
+          var label = document.createElement('label');
+          var checkbox = document.createElement('input');
+          checkbox.type = 'checkbox';
+          checkbox.checked = task.done;
+          checkbox.setAttribute('aria-label', 'Отметить задачу: ' + task.text);
+          var text = document.createElement('span');
+          text.className = 'text';
+          text.textContent = task.text;
+          label.appendChild(checkbox);
+          label.appendChild(text);
+
+          var del = document.createElement('button');
+          del.type = 'button';
+          del.className = 'del';
+          del.dataset.action = 'delete';
+          del.setAttribute('aria-label', 'Удалить задачу: ' + task.text);
+          del.innerHTML = '&times;';
+
+          li.appendChild(label);
+          li.appendChild(del);
+          list.appendChild(li);
+        });
+
+        var isEmpty = items.length === 0;
+        empty.hidden = !isEmpty;
+        empty.textContent = tasks.length === 0
+          ? 'Пока пусто. Добавьте первую задачу — она появится здесь.'
+          : 'В этом фильтре задач нет. Переключите вкладку выше.';
+
+        var done = tasks.filter(function (t) { return t.done; }).length;
+        counter.textContent = 'Всего задач: ' + tasks.length + ' · готово: ' + done;
+        clearDone.disabled = done === 0;
+        clearDone.style.opacity = done === 0 ? '0.5' : '1';
+        clearDone.style.cursor = done === 0 ? 'default' : 'pointer';
+
+        filterButtons.forEach(function (btn) {
+          var on = btn.dataset.filter === filter;
+          btn.classList.toggle('is-active', on);
+          btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      }
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var text = input.value.trim().replace(/\s+/g, ' ');
+        if (!text) { input.focus(); return; }
+        tasks.unshift({ id: String(Date.now()) + Math.random().toString(16).slice(2), text: text, done: false });
+        input.value = '';
+        save();
+        render();
+        input.focus();
+      });
+
+      list.addEventListener('change', function (event) {
+        if (!event.target.matches('input[type="checkbox"]')) return;
+        var li = event.target.closest('.item');
+        var task = tasks.find(function (t) { return t.id === li.dataset.id; });
+        if (task) { task.done = event.target.checked; save(); render(); }
+      });
+
+      list.addEventListener('click', function (event) {
+        var btn = event.target.closest('[data-action="delete"]');
+        if (!btn) return;
+        var li = btn.closest('.item');
+        tasks = tasks.filter(function (t) { return t.id !== li.dataset.id; });
+        save();
+        render();
+      });
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filter = btn.dataset.filter;
+          render();
+        });
+      });
+
+      clearDone.addEventListener('click', function () {
+        tasks = tasks.filter(function (t) { return !t.done; });
+        save();
+        render();
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
