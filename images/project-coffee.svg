@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Превью: лендинг кофейни «Дем»">
+  <rect width="400" height="240" fill="#F3E7D9"/>
+  <rect width="400" height="34" fill="#2B1D16"/>
+  <circle cx="22" cy="17" r="7" fill="#E0A15C"/>
+  <rect x="36" y="13" width="44" height="8" rx="4" fill="#F7EFE6"/>
+  <rect x="286" y="13" width="28" height="8" rx="4" fill="#B79E8C"/>
+  <rect x="322" y="13" width="28" height="8" rx="4" fill="#B79E8C"/>
+  <rect x="358" y="11" width="26" height="12" rx="6" fill="#E0A15C"/>
+
+  <rect x="24" y="66" width="150" height="18" rx="9" fill="#2B1D16"/>
+  <rect x="24" y="94" width="186" height="10" rx="5" fill="#8E7462"/>
+  <rect x="24" y="112" width="142" height="10" rx="5" fill="#8E7462"/>
+  <rect x="24" y="142" width="88" height="28" rx="14" fill="#C8743A"/>
+  <rect x="52" y="152" width="32" height="8" rx="4" fill="#FFF7EE"/>
+
+  <circle cx="296" cy="118" r="64" fill="#E7D2BC"/>
+  <path d="M262 100h68l-8 46c-2 12-12 18-26 18s-24-6-26-18l-8-46Z" fill="#FFF8F0" stroke="#2B1D16" stroke-width="3"/>
+  <path d="M328 110h14a13 13 0 0 1 0 26h-16" fill="none" stroke="#2B1D16" stroke-width="3"/>
+  <ellipse cx="296" cy="100" rx="34" ry="8" fill="#6B4630"/>
+  <path d="M282 78c-6-10 8-14 2-24M300 78c-6-10 8-14 2-24" stroke="#C8743A" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <rect x="24" y="190" width="108" height="34" rx="10" fill="#FFF8F0"/>
+  <rect x="146" y="190" width="108" height="34" rx="10" fill="#FFF8F0"/>
+  <rect x="268" y="190" width="108" height="34" rx="10" fill="#FFF8F0"/>
+  <rect x="38" y="200" width="50" height="6" rx="3" fill="#2B1D16"/>
+  <rect x="38" y="212" width="34" height="5" rx="2.5" fill="#B79E8C"/>
+  <rect x="160" y="200" width="50" height="6" rx="3" fill="#2B1D16"/>
+  <rect x="160" y="212" width="34" height="5" rx="2.5" fill="#B79E8C"/>
+  <rect x="282" y="200" width="50" height="6" rx="3" fill="#2B1D16"/>
+  <rect x="282" y="212" width="34" height="5" rx="2.5" fill="#B79E8C"/>
+</svg>

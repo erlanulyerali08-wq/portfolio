@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="520" height="400" role="img" aria-label="Рабочее место разработчика: ноутбук с кодом, редактор и макет">
+  <defs>
+    <linearGradient id="ws-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17473F"/>
+      <stop offset="1" stop-color="#0D2B27"/>
+    </linearGradient>
+    <linearGradient id="ws-screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#102724"/>
+      <stop offset="1" stop-color="#0A1C19"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="400" rx="28" fill="url(#ws-bg)"/>
+  <circle cx="452" cy="64" r="90" fill="#2BB8A3" opacity="0.18"/>
+  <circle cx="60" cy="352" r="110" fill="#FFC857" opacity="0.10"/>
+
+  <!-- Окно редактора -->
+  <rect x="58" y="58" width="404" height="250" rx="16" fill="url(#ws-screen)" stroke="#2E6B60" stroke-width="1.5"/>
+  <rect x="58" y="58" width="404" height="34" rx="16" fill="#143A34"/>
+  <rect x="58" y="76" width="404" height="16" fill="#143A34"/>
+  <circle cx="80" cy="75" r="5" fill="#FF7A6B"/>
+  <circle cx="98" cy="75" r="5" fill="#FFC857"/>
+  <circle cx="116" cy="75" r="5" fill="#2BB8A3"/>
+  <rect x="150" y="66" width="120" height="18" rx="6" fill="#0F2F2A"/>
+  <rect x="160" y="71" width="70" height="8" rx="4" fill="#5C8F86"/>
+
+  <!-- Боковая панель файлов -->
+  <rect x="58" y="92" width="108" height="216" fill="#0F2A26"/>
+  <rect x="74" y="110" width="64" height="8" rx="4" fill="#5C8F86"/>
+  <rect x="74" y="132" width="74" height="8" rx="4" fill="#2BB8A3"/>
+  <rect x="86" y="152" width="60" height="8" rx="4" fill="#E7F1EE" opacity="0.75"/>
+  <rect x="86" y="170" width="52" height="8" rx="4" fill="#E7F1EE" opacity="0.55"/>
+  <rect x="74" y="192" width="70" height="8" rx="4" fill="#FFC857" opacity="0.9"/>
+  <rect x="86" y="212" width="58" height="8" rx="4" fill="#E7F1EE" opacity="0.55"/>
+  <rect x="74" y="234" width="46" height="8" rx="4" fill="#E7F1EE" opacity="0.35"/>
+  <rect x="74" y="254" width="66" height="8" rx="4" fill="#E7F1EE" opacity="0.35"/>
+
+  <!-- Код -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="13">
+    <text x="184" y="124" fill="#5C8F86">1</text>
+    <text x="204" y="124" fill="#FFC857">&lt;!DOCTYPE</text>
+    <text x="286" y="124" fill="#9FD9CF">html&gt;</text>
+    <text x="184" y="148" fill="#5C8F86">2</text>
+    <text x="204" y="148" fill="#9FD9CF">&lt;html</text>
+    <text x="250" y="148" fill="#FFC857">lang=</text>
+    <text x="290" y="148" fill="#E9F4F1">"ru"&gt;</text>
+    <text x="184" y="172" fill="#5C8F86">3</text>
+    <text x="218" y="172" fill="#9FD9CF">&lt;head&gt;</text>
+    <text x="184" y="196" fill="#5C8F86">4</text>
+    <text x="232" y="196" fill="#2BB8A3">&lt;link</text>
+    <text x="278" y="196" fill="#FFC857">rel=</text>
+    <text x="310" y="196" fill="#E9F4F1">"stylesheet"</text>
+    <text x="184" y="220" fill="#5C8F86">5</text>
+    <text x="232" y="220" fill="#FFC857">href=</text>
+    <text x="272" y="220" fill="#E9F4F1">"css/style.css"&gt;</text>
+    <text x="184" y="244" fill="#5C8F86">6</text>
+    <text x="218" y="244" fill="#9FD9CF">&lt;/head&gt;</text>
+    <text x="184" y="268" fill="#5C8F86">7</text>
+    <text x="218" y="268" fill="#9FD9CF">&lt;body&gt;</text>
+    <text x="184" y="292" fill="#5C8F86">8</text>
+    <text x="232" y="292" fill="#2BB8A3">&lt;h1&gt;</text>
+    <text x="272" y="292" fill="#E9F4F1">Ералы Ерланулы</text>
+    <text x="356" y="292" fill="#2BB8A3">&lt;/h1&gt;</text>
+  </g>
+
+  <!-- Подставка и подписи -->
+  <rect x="140" y="308" width="240" height="10" rx="5" fill="#1C4F47"/>
+  <rect x="132" y="330" width="170" height="22" rx="11" fill="#143A34" stroke="#2BB8A3" stroke-width="1.2"/>
+  <circle cx="148" cy="341" r="4" fill="#2BB8A3"/>
+  <text x="160" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#CFE3DE">main · portfolio</text>
+  <rect x="316" y="330" width="72" height="22" rx="11" fill="#FFC857"/>
+  <text x="330" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F2F2A">git push</text>
+</svg>

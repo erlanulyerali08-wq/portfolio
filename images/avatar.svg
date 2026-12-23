@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" width="420" height="360" role="img" aria-label="Иллюстрация: студент за ноутбуком с кодом на экране">
+  <defs>
+    <linearGradient id="av-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DDEFEA"/>
+      <stop offset="1" stop-color="#C4E2DA"/>
+    </linearGradient>
+    <linearGradient id="av-screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123B34"/>
+      <stop offset="1" stop-color="#0C2723"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="360" rx="28" fill="url(#av-bg)"/>
+  <circle cx="352" cy="70" r="62" fill="#FFC857" opacity="0.45"/>
+  <circle cx="62" cy="300" r="80" fill="#2BB8A3" opacity="0.22"/>
+
+  <!-- Стол -->
+  <rect x="36" y="268" width="348" height="18" rx="9" fill="#0F2F2A"/>
+  <rect x="64" y="286" width="16" height="44" rx="6" fill="#123B34"/>
+  <rect x="340" y="286" width="16" height="44" rx="6" fill="#123B34"/>
+
+  <!-- Ноутбук -->
+  <rect x="118" y="126" width="236" height="132" rx="14" fill="url(#av-screen)" stroke="#2E6B60" stroke-width="2"/>
+  <circle cx="242" cy="136" r="3" fill="#2BB8A3"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12">
+    <text x="138" y="166" fill="#FFC857">const</text>
+    <text x="180" y="166" fill="#E9F4F1">student = {</text>
+    <text x="152" y="188" fill="#9FD9CF">name:</text>
+    <text x="196" y="188" fill="#FFC857">"Ералы"</text>
+    <text x="250" y="188" fill="#E9F4F1">,</text>
+    <text x="152" y="210" fill="#9FD9CF">group:</text>
+    <text x="206" y="210" fill="#FFC857">"ТИБ-24Р"</text>
+    <text x="152" y="232" fill="#9FD9CF">stack:</text>
+    <text x="206" y="232" fill="#2BB8A3">["HTML",</text>
+    <text x="262" y="232" fill="#2BB8A3">"CSS",</text>
+    <text x="308" y="232" fill="#2BB8A3">"JS"]</text>
+  </g>
+  <rect x="100" y="258" width="272" height="12" rx="6" fill="#1B4A42"/>
+  <rect x="216" y="260" width="40" height="4" rx="2" fill="#5C8F86"/>
+
+  <!-- Студент -->
+  <g>
+    <path d="M52 268c4-34 26-52 56-52s52 18 56 52Z" fill="#0F2F2A"/>
+    <path d="M68 268c3-22 17-36 40-36s37 14 40 36Z" fill="#1B4A42"/>
+    <circle cx="108" cy="190" r="36" fill="#E8B48F"/>
+    <path d="M72 184c0-24 16-42 36-42s36 18 36 42c-8-12-20-18-36-18s-28 6-36 18Z" fill="#0F2F2A"/>
+    <circle cx="96" cy="196" r="3.4" fill="#0F2F2A"/>
+    <circle cx="121" cy="196" r="3.4" fill="#0F2F2A"/>
+    <path d="M98 210c6 5 14 5 20 0" stroke="#0F2F2A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <!-- Рука к ноутбуку -->
+    <path d="M142 242c16-2 30 0 44 8" stroke="#E8B48F" stroke-width="13" fill="none" stroke-linecap="round"/>
+    <path d="M140 240c10-6 20-6 30-2" stroke="#1B4A42" stroke-width="16" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Плашка со статусом -->
+  <rect x="282" y="56" width="104" height="30" rx="15" fill="#0F2F2A"/>
+  <circle cx="300" cy="71" r="5" fill="#2BB8A3"/>
+  <text x="312" y="75" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#F4F8F6">учиться</text>
+</svg>

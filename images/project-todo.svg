@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Превью: список дел с сохранением в браузере">
+  <rect width="400" height="240" fill="#E6F1EE"/>
+  <circle cx="352" cy="42" r="52" fill="#FFC857" opacity="0.5"/>
+  <circle cx="42" cy="210" r="60" fill="#2BB8A3" opacity="0.22"/>
+
+  <rect x="66" y="30" width="268" height="186" rx="18" fill="#FFFFFF" stroke="#C9DCD7" stroke-width="2"/>
+  <rect x="86" y="48" width="106" height="14" rx="7" fill="#0F2F2A"/>
+  <rect x="86" y="70" width="64" height="8" rx="4" fill="#8FA9A3"/>
+
+  <rect x="86" y="92" width="228" height="28" rx="10" fill="#F1F7F5" stroke="#D5E1DD"/>
+  <rect x="98" y="102" width="120" height="8" rx="4" fill="#A9BFBA"/>
+  <rect x="270" y="98" width="36" height="16" rx="8" fill="#0F2F2A"/>
+
+  <g>
+    <rect x="86" y="132" width="228" height="22" rx="8" fill="#F7FAF9"/>
+    <rect x="96" y="139" width="8" height="8" rx="2" fill="#0F2F2A"/>
+    <rect x="112" y="139" width="96" height="8" rx="4" fill="#8FA9A3"/>
+    <rect x="288" y="138" width="16" height="10" rx="5" fill="#E9B0A6"/>
+
+    <rect x="86" y="160" width="228" height="22" rx="8" fill="#F7FAF9"/>
+    <rect x="96" y="167" width="8" height="8" rx="2" fill="#2BB8A3"/>
+    <path d="M98 171l3 3 5-6" stroke="#FFFFFF" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="112" y="167" width="120" height="8" rx="4" fill="#B8C9C5"/>
+    <rect x="288" y="166" width="16" height="10" rx="5" fill="#E9B0A6"/>
+
+    <rect x="86" y="188" width="228" height="16" rx="6" fill="#0F2F2A"/>
+    <rect x="96" y="193" width="60" height="6" rx="3" fill="#CFE3DE"/>
+    <rect x="266" y="193" width="38" height="6" rx="3" fill="#FFC857"/>
+  </g>
+</svg>

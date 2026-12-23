@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Логотип ЕЕ">
+  <rect width="64" height="64" rx="16" fill="#0F2F2A"/>
+  <path d="M16 18h14v6H23v5h6v6h-6v5h7v6H16V18Z" fill="#F4F8F6"/>
+  <path d="M48 18H34v6h7v5h-6v6h6v5h-7v6h14V18Z" fill="#FFC857"/>
+  <rect x="28" y="14" width="8" height="36" rx="3" fill="#2BB8A3"/>
+</svg>
