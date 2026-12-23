@@ -16,9 +16,9 @@
 ## Технологии
 
 - HTML5, CSS3 (Flexbox, Grid, адаптивность);
-- JavaScript (DOM, события, `localStorage`, IntersectionObserver);
+- JavaScript (DOM, события, `localStorage`);
 - Git, GitHub, GitHub Pages;
-- VS Code, DevTools, W3C-валидаторы.
+- VS Code, DevTools, локальная проверка разметки и консоли браузера.
 
 ## Как открыть локально
 
